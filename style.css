@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #fff9f5;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #c0392b;
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    background: url('bakso.png') center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+}
+
+.hero-text {
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    max-width: 350px;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #e74c3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* MENU SECTION */
+.menu {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.menu-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.menu-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TENTANG */
+.tentang, .kontak {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        background: #c0392b;
+        padding: 15px;
+    }
+    nav.active {
+        display: flex;
+    }
+    .hamburger {
+        display: block;
+    }
+}
+
+
+.map {
+  
+    text-align: center;
+}

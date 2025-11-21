@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakso Nusantara</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">Bakso Nusantara</div>
+    <nav id="nav-menu">
+        <a href="#home">Beranda</a>
+        <a href="#menu">Menu</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Kenikmatan Bakso Asli Indonesia</h1>
+        <p>Bakso lezat dengan bahan berkualitas dan rasa autentik.</p>
+        <a href="#menu" class="btn">Lihat Menu</a>
+    </div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="menu">
+    <h2>Menu Kami</h2>
+    <div class="menu-grid">
+        <div class="menu-card">
+            <img src="3.png" alt="Bakso Urat" />
+            <h3>Bakso Urat</h3>
+            <p>Bakso urat besar dengan kuah gurih.</p>
+        </div>
+        <div class="menu-card">
+            <img src="1.png" alt="Bakso Telur" />
+            <h3>Bakso Telur</h3>
+            <p>Bakso daging isi telur ayam utuh.</p>
+        </div>
+        <div class="menu-card">
+            <img src="2.png" alt="Bakso Mercon" />
+            <h3>Bakso Mercon</h3>
+            <p>Sensasi pedas meledak dalam satu suapan.</p>
+        </div>
+    </div>
+</section>
+
+<!-- TENTANG SECTION -->
+<section id="tentang" class="tentang">
+    <h2>Tentang Kami</h2>
+    <p>
+        Bakso Nusantara berdiri sejak 2020 dengan misi menghadirkan bakso terbaik
+        dari bahan daging sapi pilihan, bumbu tradisional, dan cita rasa khas Indonesia.
+    </p>
+</section>
+
+<!-- KONTAK SECTION -->
+<section id="kontak" class="kontak">
+    <h2>Kontak</h2>
+    <p>📍 Jl. jambangan wadas rt 2 rw 2</p>
+    <p>📞 0838-1746-1298</p>
+    <p>📧 info@baksoantigalau</p>
+</section>
+<div class="map">
+<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3959.6621944851468!2d109.989587!3d-7.048922999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwMDInNTYuMSJTIDEwOcKwNTknMjIuNSJF!5e0!3m2!1sid!2sid!4v1763539563034!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Bakso antigalau. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        const nav = document.getElementById("nav-menu");
+        nav.classList.toggle("active");
+    }
+</script>
+
+</body>
+</html>
